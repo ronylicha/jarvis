@@ -15,7 +15,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 
 from jarvis_core.config import settings
-from jarvis_core.llm_router import LLMResponse, LLMRouter, LLMRouterError
+from jarvis_core.llm_router import LLMResponse, LLMRouter, LLMRouterError, PROVIDERS
 from jarvis_core.cli_agents import detect_all_agents, get_agents_summary
 
 logger = structlog.get_logger(__name__)
